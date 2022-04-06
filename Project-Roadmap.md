@@ -4,7 +4,7 @@ This page documents the strategy and plans for the project.
 
 The project will follow a [semantic versioning](https://semver.org) scheme, to the extent that this makes sense on a digital cartography project.  In general, major version changes imply changes in compatibility with backing data sources; minor versions reflect changes in our application of data attributes to the rendered map; and micro versions represent bug fixes.  The first two major version definitions are as follows:
 
-* **v1.x.x**: A map with a reasonably-complete set of features for a general-purpose map, as described below.  This version is based entirely on the most recently-published version of OpenMapTiles.
+* **v1.x.x**: A map with a reasonably-complete set of features for a general-purpose map, as described below.  This version is based entirely on the most recently-published version of the OpenMapTiles schema.
 * **v2.x.x**: A map which extends the features from v1.x.x, and incorporates additional custom vector layers beyond those used by OpenMapTiles.
 
 ## Version 1.0 Minimum Viable Product
