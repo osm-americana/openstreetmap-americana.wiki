@@ -24,6 +24,7 @@ Version 1.0 of Americana is intended to be a reasonably-complete map that covers
 - [ ] Places (comprehensive)
 - [ ] Points of Interest
 - [x] Protected areas
+- [ ] Rail
 - [ ] Roads
   - [x] Class styling
   - [x] Expressway differentiation
@@ -32,7 +33,6 @@ Version 1.0 of Americana is intended to be a reasonably-complete map that covers
     - [ ] US Interstate, US Highway, & state-level routes
   - [x] Paved/unpaved styling
   - [ ] Toll road differentiation
-- [ ] Rail
 - [x] Water
 
 ## Version 2.0 High-level Features
