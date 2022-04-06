@@ -14,8 +14,8 @@ Version 1.0 of Americana is intended to be a reasonably-complete map that covers
 - [ ] Airports & runways
 - [ ] Area features
   - [ ] Educational
-  - [ ] Military bases
   - [ ] Marinas
+  - [ ] Military bases
   - [ ] Parks
   - [ ] Tourism sites e.g. zoos, amusement parks
 - [x] Boundaries
