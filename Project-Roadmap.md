@@ -50,3 +50,5 @@ Work needed to complete this includes:
 # Governance
 
 It is desirable that the project transition from the founder's personal github account to an appropriate organizational account.  This would signal to contributors that the project is community-owned and broadly reflects a North American cultural understanding.  To that end, the project will seek to transition to an appropriate organizational owner such as OSM US.
+
+Additionally, we hope that OpenStreetMap Americana will become a promoted regional map style accessible from the [OpenStreetMap US website](https://www.openstreetmap.us/).
