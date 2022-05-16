@@ -11,12 +11,12 @@ The project will follow a [semantic versioning](https://semver.org) scheme, to t
 
 Version 1.0 of Americana is intended to be a reasonably-complete map that covers all of the must-have features for a usable, minimally-acceptable American-style general purpose map.  This minimum feature set includes:
 
-- [ ] Airports & runways
+- [x] Airports & runways
 - [ ] Area features
   - [ ] Educational
   - [ ] Marinas
   - [ ] Military bases
-  - [ ] Parks
+  - [x] Parks
   - [ ] Tourism sites e.g. zoos, amusement parks
 - [ ] Boundaries (comprehensive)
 - [x] Buildings
