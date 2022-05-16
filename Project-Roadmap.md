@@ -19,6 +19,7 @@ Version 1.0 of Americana is intended to be a reasonably-complete map that covers
   - [x] Parks
   - [ ] Tourism sites e.g. zoos, amusement parks
 - [ ] Boundaries (comprehensive)
+  - [ ] Aboriginal lands
 - [x] Buildings
 - [ ] Paths
 - [ ] Places (comprehensive)
