@@ -32,9 +32,9 @@ Version 1.0 of Americana is intended to be a reasonably-complete map that covers
 - [ ] Roads
   - [x] Class styling
   - [x] Expressway differentiation
-  - [ ] Highway shields
-    - [ ] Canada national & provincial highways
-    - [ ] US Interstate, US Highway, & state-level routes
+  - [x] Highway shields
+    - [x] Canada national & provincial highways
+    - [x] US Interstate, US Highway, & state-level routes (except Tennessee -- it's complicated!)
   - [x] Paved/unpaved styling
   - [ ] Toll road differentiation
 - [x] Water
