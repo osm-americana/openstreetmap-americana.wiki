@@ -29,14 +29,14 @@ Version 1.0 of Americana is intended to be a reasonably-complete map that covers
   - [ ] Class styling
   - [ ] Service track differentiation
   - [ ] Station icons and labels
-- [ ] Roads
+- [x] Roads
   - [x] Class styling
   - [x] Expressway differentiation
   - [x] Highway shields
     - [x] Canada national & provincial highways
     - [x] US Interstate, US Highway, & state-level routes (except Tennessee -- it's complicated!)
   - [x] Paved/unpaved styling
-  - [ ] Toll road differentiation
+  - [x] Toll road differentiation
 - [x] Water
 
 ## Version 2.0 High-level Features
