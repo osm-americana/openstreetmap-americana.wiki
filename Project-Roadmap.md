@@ -25,8 +25,8 @@ Version 1.0 of Americana is intended to be a reasonably-complete map that covers
 - [ ] Points of Interest
 - [x] Protected areas
 - [ ] Rail
-  - [ ] Class styling
-  - [ ] Service track differentiation
+  - [x] Class styling
+  - [x] Service track differentiation
   - [ ] Station icons and labels
 - [x] Roads
   - [x] Class styling
