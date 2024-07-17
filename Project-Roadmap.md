@@ -47,11 +47,11 @@ Work needed to complete this includes:
 - Modify planetiler so that it has the [ability to configure arbitrary outputs](https://github.com/onthegomap/planetiler/issues/18).
 - Develop schema configurations for the custom layers and establish source code control, likely in a sub-folder of this repo
 - Establish a hosting, management, and governance strategy for the custom layers, likely in partnership with OpenStreetMap US
-- Configure continuous integration / continuous deployment of custom layers into cloud hosting
+- [x] COMPLETE: Configure continuous integration / continuous deployment of custom layers into cloud hosting
 - Identify the set of custom layers that will comprise v2.0.0 and develop front-end styles
 
 # Governance
 
 It is desirable that the project transition from the founder's personal github account to an appropriate organizational account.  This would signal to contributors that the project is community-owned and broadly reflects a North American cultural understanding.  To that end, the project will seek to transition to an appropriate organizational owner such as OSM US.
 
-Additionally, we hope that OpenStreetMap Americana will become a promoted regional map style accessible from the [OpenStreetMap US website](https://www.openstreetmap.us/).
+[x] COMPLETE: Additionally, we hope that OpenStreetMap Americana will become a promoted regional map style accessible from the [OpenStreetMap US website](https://www.openstreetmap.us/).
